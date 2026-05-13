@@ -1,7 +1,7 @@
 import { useState } from "react";
-import ToggleButton from "./ToggleButton";
-import ConverterInput from "./ConverterInput";
-import Result from "./Result";
+import ToggleButton from "./Components/ToggleButton";
+import ConverterInput from "./Components/ConverterInput.jsx";
+import Result from "./Components/Result.jsx";
 import "./App.css";
 
 function App() {
